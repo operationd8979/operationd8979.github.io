@@ -1,0 +1,12 @@
+# Addresses that something outside this repository opens. One per line, then where it is used.
+# A page listed here must keep existing; to move one, leave a page at the old address.
+/app-ads.txt                          AdMob, for every app of the account
+/                                     Website in every Google Play listing
+/task-manager/privacy/                Task Manager's Google Play listing
+/task-manager/privacy/vi/             built into the Task Manager app
+/task-manager/privacy/en/             built into the Task Manager app
+/task-manager/privacy/ja/             built into the Task Manager app
+/personal-core-services/              home page of the shared Google sign-in
+/personal-core-services/privacy/      privacy policy of the shared Google sign-in
+/flashcard/                           linked from the shared Google sign-in's home page
+/flashcard/privacy/                   linked from the shared Google sign-in's home page
