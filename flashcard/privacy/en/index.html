@@ -24,7 +24,7 @@
 <main>
 <p class="lang"><a href="../vi/">Tiếng Việt</a> · English</p>
 <h1>FlashCard Privacy Policy</h1>
-<p class="meta">Last updated: 24 December 2026 · Developer: Hoàng Dũng IT</p>
+<p class="meta">Last updated: 27 December 2026 · Developer: Hoàng Dũng IT</p>
 
 <p>This policy explains how the <strong>FlashCard</strong> app (Android, package <code>com.flashcard</code>) handles data. In short: your cards stay between your phone and your own Google Drive. We run no servers and receive none of your data. The app has no ads, no analytics and no crash reporting.</p>
 <h2>1. Google account data the app uses</h2>
@@ -35,13 +35,16 @@
 <p>The app reads the cards in those Google Sheets files and writes back only your study progress: the level, the number of reviews and the time of the last review of a card. It never creates or deletes files.</p>
 <h2>2. Where the data is kept</h2>
 <p>Cards and progress are stored on your phone so you can study offline, protected by Android's app sandbox. Sign-in tokens are kept in Android's secure storage. Data travels directly between your phone and Google over an encrypted connection.</p>
+<p>If you enter an access code for updates, the app keeps it only on your phone, encrypted with a key held by Android, and leaves it out of backups.</p>
 <h2>3. Sharing</h2>
 <p>We do not collect, sell or share your data, and we do not use it for advertising or to train AI models. FlashCard's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>4. App updates</h2>
-<p>The app checks a public Google Drive link for a new version and downloads it when you agree. That request contains none of your cards or account data.</p>
+<p>The app contacts GitHub to look for a new version: when you open it, when you ask it to, and about once a day in the background while the daily check is on. It downloads a version only after you agree. The requests carry the access code you entered, which only lets the app read its own update files. They contain none of your cards and nothing about your Google account. Like any website, GitHub sees your phone's IP address; its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a> explains how it handles that. You can turn the daily check off or remove the access code in the app's settings; without a code the app does not contact GitHub.</p>
+<p>Versions up to 1.0.5 check a public Google Drive link instead. That request also contains none of your cards or account data.</p>
 <h2>5. Deleting data and removing access</h2>
 <ul>
 	<li>Signing out removes the sign-in tokens. The cards stay on the phone, hidden, for the next time that account signs in.</li>
+	<li>Removing the access code in the app's settings deletes it from the phone.</li>
 	<li>Uninstalling the app or clearing its data deletes everything it keeps on the phone. Your files in Google Drive are not touched.</li>
 	<li>You can remove the app's access at any time in your <a href="https://myaccount.google.com/connections">Google Account</a>.</li>
 </ul>

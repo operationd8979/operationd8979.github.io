@@ -1,6 +1,6 @@
 ---
 title: Chính sách quyền riêng tư của FlashCard
-updated: 2026-12-24
+updated: 2026-12-27
 ---
 
 Chính sách này giải thích ứng dụng **FlashCard** (Android, mã gói `com.flashcard`) xử lý dữ liệu như thế nào. Tóm tắt: thẻ của bạn chỉ đi giữa điện thoại và Google Drive của chính bạn. Chúng tôi không có máy chủ và không nhận dữ liệu nào của bạn. Ứng dụng không có quảng cáo, không phân tích người dùng và không báo lỗi về bên thứ ba.
@@ -16,17 +16,22 @@ Chính sách này giải thích ứng dụng **FlashCard** (Android, mã gói `c
 
 Thẻ và tiến độ được lưu trên điện thoại để học khi không có mạng, và được vùng cách ly ứng dụng của Android bảo vệ. Mã đăng nhập nằm trong kho bảo mật của Android. Dữ liệu đi thẳng giữa điện thoại và Google qua kết nối mã hóa.
 
+Nếu bạn nhập mã truy cập để nhận bản cập nhật, ứng dụng chỉ lưu mã đó trên điện thoại, được mã hóa bằng khóa do Android giữ, và không đưa vào bản sao lưu.
+
 ## 3. Chia sẻ
 
 Chúng tôi không thu thập, bán hay chia sẻ dữ liệu của bạn, và không dùng dữ liệu đó cho quảng cáo hay để huấn luyện mô hình AI. Việc FlashCard sử dụng thông tin nhận từ API của Google tuân thủ [Chính sách dữ liệu người dùng của Dịch vụ API Google](https://developers.google.com/terms/api-services-user-data-policy), bao gồm các yêu cầu Sử dụng hạn chế (Limited Use).
 
 ## 4. Cập nhật ứng dụng
 
-Ứng dụng kiểm tra một liên kết Google Drive công khai để biết có phiên bản mới, và tải về khi bạn đồng ý. Yêu cầu đó không chứa thẻ hay dữ liệu tài khoản của bạn.
+Ứng dụng liên hệ GitHub để tìm phiên bản mới: khi bạn mở ứng dụng, khi bạn yêu cầu, và khoảng mỗi ngày một lần ở chế độ nền nếu bật kiểm tra hằng ngày. Ứng dụng chỉ tải phiên bản mới sau khi bạn đồng ý. Các yêu cầu này kèm mã truy cập bạn đã nhập, mã chỉ cho phép ứng dụng đọc các tệp cập nhật của nó. Chúng không chứa thẻ của bạn hay thông tin nào về tài khoản Google. Như mọi trang web, GitHub thấy địa chỉ IP của điện thoại; [tuyên bố về quyền riêng tư của GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) giải thích họ xử lý địa chỉ đó như thế nào. Bạn có thể tắt kiểm tra hằng ngày hoặc xóa mã truy cập trong phần cài đặt của ứng dụng; khi không có mã, ứng dụng không liên hệ GitHub.
+
+Các phiên bản đến 1.0.5 thì kiểm tra một liên kết Google Drive công khai. Yêu cầu đó cũng không chứa thẻ hay dữ liệu tài khoản của bạn.
 
 ## 5. Xóa dữ liệu và gỡ quyền truy cập
 
 - Đăng xuất sẽ xóa mã đăng nhập. Thẻ vẫn nằm trên điện thoại ở trạng thái ẩn, chờ lần đăng nhập sau của chính tài khoản đó.
+- Xóa mã truy cập trong phần cài đặt của ứng dụng sẽ xóa mã khỏi điện thoại.
 - Gỡ ứng dụng hoặc xóa dữ liệu ứng dụng sẽ xóa mọi thứ nó lưu trên điện thoại. Các tệp trong Google Drive của bạn không bị ảnh hưởng.
 - Bạn có thể gỡ quyền truy cập của ứng dụng bất cứ lúc nào trong [Tài khoản Google](https://myaccount.google.com/connections).
 
