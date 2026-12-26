@@ -16,6 +16,10 @@ test('bold, italic, code and links', () => {
 	);
 });
 
+test('nothing inside a code span is read as Markdown', () => {
+	assert.equal(inline('`a*b*c` and `[x](y)` and `<p>`'), '<code>a*b*c</code> and <code>[x](y)</code> and <code>&lt;p&gt;</code>');
+});
+
 test('text is escaped, a block of HTML is kept', () => {
 	assert.equal(toHtml('a < b & c'), '<p>a &lt; b &amp; c</p>');
 	assert.equal(toHtml('<p lang="vi">Xin chào</p>'), '<p lang="vi">Xin chào</p>');

@@ -6,9 +6,9 @@ change a policy or add an app; read it first.
 
 # Rules
 
-- The rules shared by all factory repositories bind here too: section *Every change* of
-  `plugins/factory/shared/conventions.md` on `main` of `operationd8979/app-factory`, and
-  `shared/code-comments.md` before writing code.
+- The rules shared by all factory repositories bind here too: section *Every change* of the
+  factory plugin's `shared/conventions.md`, and its `shared/code-comments.md` before writing
+  code.
 - **This repository is public and a merge to `main` is live within minutes.** Every pull
   request waits for the owner's merge. Nothing private goes in: no name of a private
   repository, no path on the owner's machines, no key, no app that needs no public page.

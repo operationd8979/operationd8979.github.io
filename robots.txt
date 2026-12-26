@@ -4,3 +4,8 @@ Disallow: /layout/
 Disallow: /scripts/
 Disallow: /test/
 Disallow: /site.json
+Disallow: /package.json
+Disallow: /addresses-in-use.txt
+Disallow: /README.md
+Disallow: /AGENTS.md
+Disallow: /CLAUDE.md

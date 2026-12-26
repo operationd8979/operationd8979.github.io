@@ -156,7 +156,7 @@ function homePage(site) {
 	});
 }
 
-/** Every generated page, as a map from its path in the repository to its HTML. */
+/** Keyed by the page's path in the repository. */
 export function render(root) {
 	const site = loadSite(root);
 	const pages = new Map([['index.html', homePage(site)]]);
@@ -170,7 +170,6 @@ export function render(root) {
 	return pages;
 }
 
-/** The generated pages whose committed copy is missing or differs. */
 export function stale(root) {
 	return [...render(root)].filter(([file, html]) => {
 		const target = path.join(root, file);

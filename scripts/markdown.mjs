@@ -1,17 +1,19 @@
 const escape = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 export function inline(text) {
-	return escape(text)
-		.replace(/`([^`]+)`/g, '<code>$1</code>')
-		.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-		.replace(/\*([^*]+)\*/g, '<em>$1</em>')
-		.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, href) => `<a href="${href.replace(/"/g, '&quot;')}">${label}</a>`);
+	return text
+		.split(/(`[^`]+`)/)
+		.map((part, index) => {
+			if (index % 2) return `<code>${escape(part.slice(1, -1))}</code>`;
+			return escape(part)
+				.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+				.replace(/\*([^*]+)\*/g, '<em>$1</em>')
+				.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, href) => `<a href="${href.replace(/"/g, '&quot;')}">${label}</a>`);
+		})
+		.join('');
 }
 
-/**
- * The subset the policies use: `## ` headings, paragraphs, `- ` lists, bold, italic, code and
- * links. A block that starts with `<` is HTML and is kept as written.
- */
+/** A block that starts with `<` is HTML and is kept as written. */
 export function toHtml(markdown) {
 	return markdown
 		.trim()
@@ -35,7 +37,7 @@ export function toHtml(markdown) {
 		.join('\n');
 }
 
-/** Splits `---` front matter (plain `key: value` lines) from the body. */
+/** The front matter is plain `key: value` lines, not YAML. */
 export function parseSource(text, file) {
 	const match = text.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
 	if (!match) throw new Error(`${file}: no front matter`);
