@@ -1,0 +1,30 @@
+{
+	"developer": "Hoàng Dũng IT",
+	"origin": "https://operationd8979.github.io",
+	"contact": "hoangdung.proelsalo@gmail.com",
+	"apps": [
+		{
+			"slug": "task-manager",
+			"name": "Task Manager",
+			"kind": "play",
+			"package": "io.github.operationd8979.taskmanager",
+			"languages": ["vi", "en", "ja"],
+			"listed": true,
+			"summary": "A day-by-day timeline for your tasks, with repeating tasks and reminders. Everything stays on your phone."
+		},
+		{
+			"slug": "flashcard",
+			"name": "FlashCard",
+			"kind": "personal",
+			"languages": ["vi", "en"],
+			"listed": false
+		},
+		{
+			"slug": "personal-core-services",
+			"name": "Personal Core Services",
+			"kind": "service",
+			"languages": ["vi", "en"],
+			"listed": false
+		}
+	]
+}

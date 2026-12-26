@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Generated from content/flashcard/privacy.vi.md by scripts/build.mjs. Edit the source, then run "npm run build". -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -9,10 +10,13 @@
 	:root { color-scheme: light dark; --text: #1a1a1a; --muted: #555; --bg: #fff; --rule: #ddd; }
 	@media (prefers-color-scheme: dark) { :root { --text: #eee; --muted: #aaa; --bg: #121212; --rule: #333; } }
 	body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, sans-serif; }
+	html:lang(ja) body { line-height: 1.7; }
 	main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
 	h1 { font-size: 1.6rem; margin-bottom: 4px; }
 	h2 { font-size: 1.15rem; margin-top: 32px; border-top: 1px solid var(--rule); padding-top: 16px; }
-	.meta, .lang { color: var(--muted); font-size: .9rem; }
+	.meta, .lang, .muted { color: var(--muted); }
+	.meta, .lang { font-size: .9rem; }
+	.choices li { margin: 8px 0; font-size: 1.1rem; }
 	a { color: inherit; }
 </style>
 </head>
@@ -23,36 +27,28 @@
 <p class="meta">Cập nhật lần cuối: 24 tháng 12 năm 2026 · Nhà phát triển: Hoàng Dũng IT</p>
 
 <p>Chính sách này giải thích ứng dụng <strong>FlashCard</strong> (Android, mã gói <code>com.flashcard</code>) xử lý dữ liệu như thế nào. Tóm tắt: thẻ của bạn chỉ đi giữa điện thoại và Google Drive của chính bạn. Chúng tôi không có máy chủ và không nhận dữ liệu nào của bạn. Ứng dụng không có quảng cáo, không phân tích người dùng và không báo lỗi về bên thứ ba.</p>
-
 <h2>1. Dữ liệu tài khoản Google mà ứng dụng dùng</h2>
 <ul>
 	<li><strong>Mã tài khoản và địa chỉ email</strong>: để hiện tài khoản đang đăng nhập và để thẻ của từng tài khoản nằm riêng trên điện thoại.</li>
 	<li><strong>Tệp thẻ ghi nhớ trong Google Drive</strong>, qua quyền <code>drive.file</code>: chỉ những tệp được tạo hoặc được mở bằng dự án Google của FlashCard. Ứng dụng không thấy được tệp nào khác trong Drive của bạn.</li>
 </ul>
 <p>Ứng dụng đọc thẻ trong các tệp Google Sheets đó và chỉ ghi lại tiến độ học: cấp độ, số lần ôn và thời điểm ôn gần nhất của mỗi thẻ. Ứng dụng không bao giờ tạo hay xóa tệp.</p>
-
 <h2>2. Dữ liệu được lưu ở đâu</h2>
 <p>Thẻ và tiến độ được lưu trên điện thoại để học khi không có mạng, và được vùng cách ly ứng dụng của Android bảo vệ. Mã đăng nhập nằm trong kho bảo mật của Android. Dữ liệu đi thẳng giữa điện thoại và Google qua kết nối mã hóa.</p>
-
 <h2>3. Chia sẻ</h2>
 <p>Chúng tôi không thu thập, bán hay chia sẻ dữ liệu của bạn, và không dùng dữ liệu đó cho quảng cáo hay để huấn luyện mô hình AI. Việc FlashCard sử dụng thông tin nhận từ API của Google tuân thủ <a href="https://developers.google.com/terms/api-services-user-data-policy">Chính sách dữ liệu người dùng của Dịch vụ API Google</a>, bao gồm các yêu cầu Sử dụng hạn chế (Limited Use).</p>
-
 <h2>4. Cập nhật ứng dụng</h2>
 <p>Ứng dụng kiểm tra một liên kết Google Drive công khai để biết có phiên bản mới, và tải về khi bạn đồng ý. Yêu cầu đó không chứa thẻ hay dữ liệu tài khoản của bạn.</p>
-
 <h2>5. Xóa dữ liệu và gỡ quyền truy cập</h2>
 <ul>
 	<li>Đăng xuất sẽ xóa mã đăng nhập. Thẻ vẫn nằm trên điện thoại ở trạng thái ẩn, chờ lần đăng nhập sau của chính tài khoản đó.</li>
 	<li>Gỡ ứng dụng hoặc xóa dữ liệu ứng dụng sẽ xóa mọi thứ nó lưu trên điện thoại. Các tệp trong Google Drive của bạn không bị ảnh hưởng.</li>
 	<li>Bạn có thể gỡ quyền truy cập của ứng dụng bất cứ lúc nào trong <a href="https://myaccount.google.com/connections">Tài khoản Google</a>.</li>
 </ul>
-
 <h2>6. Trẻ em</h2>
 <p>Ứng dụng không hướng tới trẻ em dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ em.</p>
-
 <h2>7. Thay đổi chính sách</h2>
 <p>Khi chính sách thay đổi, chúng tôi cập nhật trang này và ngày "Cập nhật lần cuối" ở trên.</p>
-
 <h2>8. Liên hệ</h2>
 <p>Câu hỏi hoặc yêu cầu về quyền riêng tư: Hoàng Dũng IT, email <a href="mailto:hoangdung.proelsalo@gmail.com">hoangdung.proelsalo@gmail.com</a>.</p>
 </main>
