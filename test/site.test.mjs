@@ -73,7 +73,7 @@ test('an app that is not listed stays out of search results and off the home pag
 
 test('a policy that changed in one language only is refused', t => {
 	const copy = copyOfSources(t);
-	edit(copy, 'content/task-manager/privacy.en.md', text => text.replace('updated: 2026-10-18', 'updated: 2026-12-26'));
+	edit(copy, 'content/task-manager/privacy.en.md', text => text.replace(/^updated: .*$/m, 'updated: 2026-12-26'));
 	assert.throws(() => render(copy), /changes in every language at once/);
 });
 
@@ -94,7 +94,7 @@ test('a language without its text, and a text without its language, are refused'
 test('a date that is not a real day is refused', t => {
 	const copy = copyOfSources(t);
 	for (const language of ['vi', 'en']) {
-		edit(copy, `content/flashcard/privacy.${language}.md`, text => text.replace('updated: 2026-12-24', 'updated: 2026-02-30'));
+		edit(copy, `content/flashcard/privacy.${language}.md`, text => text.replace(/^updated: .*$/m, 'updated: 2026-02-30'));
 	}
 	assert.throws(() => render(copy), /must be a date as YYYY-MM-DD/);
 });
