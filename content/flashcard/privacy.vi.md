@@ -26,6 +26,8 @@ Chúng tôi không thu thập, bán hay chia sẻ dữ liệu của bạn, và k
 
 Ứng dụng liên hệ GitHub để tìm phiên bản mới: khi bạn mở ứng dụng, khi bạn yêu cầu, và khoảng mỗi ngày một lần ở chế độ nền nếu bật kiểm tra hằng ngày. Ứng dụng chỉ tải phiên bản mới sau khi bạn đồng ý. Các yêu cầu này kèm mã truy cập bạn đã nhập, mã chỉ cho phép ứng dụng đọc các tệp cập nhật của nó. Chúng không chứa thẻ của bạn hay thông tin nào về tài khoản Google. Như mọi trang web, GitHub thấy địa chỉ IP của điện thoại; [tuyên bố về quyền riêng tư của GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) giải thích họ xử lý địa chỉ đó như thế nào. Bạn có thể tắt kiểm tra hằng ngày hoặc xóa mã truy cập trong phần cài đặt của ứng dụng; khi không có mã, ứng dụng không liên hệ GitHub.
 
+Việc này cần hai quyền của Android. **Cài ứng dụng từ nguồn này** chỉ cần khi bạn chọn cập nhật, vì ứng dụng tự chuyển phiên bản mới cho trình cài đặt của Android. **Thông báo** được hỏi sau khi bạn đã lưu mã truy cập, và chỉ dùng để báo có phiên bản mới hoặc đã cập nhật xong. Cả hai quyền không gửi dữ liệu nào đi; không cấp quyền thì bạn vẫn học bình thường.
+
 Các phiên bản đến 1.0.5 thì kiểm tra một liên kết Google Drive công khai. Yêu cầu đó cũng không chứa thẻ hay dữ liệu tài khoản của bạn.
 
 ## 5. Xóa dữ liệu và gỡ quyền truy cập

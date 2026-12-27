@@ -26,6 +26,8 @@ We do not collect, sell or share your data, and we do not use it for advertising
 
 The app contacts GitHub to look for a new version: when you open it, when you ask it to, and about once a day in the background while the daily check is on. It downloads a version only after you agree. The requests carry the access code you entered, which only lets the app read its own update files. They contain none of your cards and nothing about your Google account. Like any website, GitHub sees your phone's IP address; its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) explains how it handles that. You can turn the daily check off or remove the access code in the app's settings; without a code the app does not contact GitHub.
 
+Android asks for two permissions for this. **Installing apps from this source** is needed only when you choose to update, because the app hands the new version to Android's installer itself. **Notifications** are asked for once an access code is stored, and only tell you about a new version or an update that has finished. Neither sends any data, and without them you can still study.
+
 Versions up to 1.0.5 check a public Google Drive link instead. That request also contains none of your cards or account data.
 
 ## 5. Deleting data and removing access
